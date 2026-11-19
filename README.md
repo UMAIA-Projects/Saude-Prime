@@ -3,10 +3,6 @@
 
 # Saúde Prime++ Development Report
 
-Welcome to the documentation pages of **Saúde Prime++**!
-
----
-
 ## Vision Statement
 
 Para pessoas que precisam ou procuram análises e consultas especializadas, a **Saúde Prime++** é uma aplicação de gestão clínica multi-perfil que centraliza o agendamento de consultas, o acesso a documentos clínicos, a fila virtual e a comunicação entre pacientes, médicos, rececionistas e administradores.
