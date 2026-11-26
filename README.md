@@ -11,7 +11,7 @@ Para pessoas que precisam ou procuram análises e consultas especializadas, a **
 ## Product Main Features
 
 - **Autenticação e gestão de perfis** - Registo, login, recuperação de password e gestão de permissões por role (Paciente, Médico, Rececionista, Admin)
-- **Portal do Paciente** - Agendamento, reagendamento e cancelamento de consultas; histórico clínico; acesso e download de documentos; fila virtual; notificações
+- **Portal do Paciente** - Agendamento, reagendamento e cancelamento de consultas; histórico clínico; acesso e download de documentos; fila virtual e notificações
 - **Portal do Médico** - Gestão de agenda; bloqueio de horários de indisponibilidade; registo de consultas; envio de documentos clínicos; gestão da fila virtual
 - **Portal da Receção** - Gestão de pacientes; agendamentos; controlo da fila virtual
 - **Portal do Admin** - Gestão de utilizadores e permissões; exportação de relatórios para seguradoras; envio de newsletter
